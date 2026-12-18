@@ -1579,6 +1579,8 @@ public final class CollectionsPlume {
       // TODO: Remove the unneeded.suppression key when the minimum EISOP Checker Framework
       // version always reports the assignment.
       "allcheckers:unneeded.suppression",
+      // The cast to a type variable cannot be checked.
+      "keyfor:cast.unsafe",
       "unchecked"
     })
     T invalidT = (T) new Object();
@@ -1655,6 +1657,8 @@ public final class CollectionsPlume {
       // TODO: Remove the unneeded.suppression key when the minimum EISOP Checker Framework
       // version always reports the assignment.
       "allcheckers:unneeded.suppression",
+      // The cast to a type variable cannot be checked.
+      "keyfor:cast.unsafe",
       "unchecked"
     })
     T nothing = (T) new Object();
