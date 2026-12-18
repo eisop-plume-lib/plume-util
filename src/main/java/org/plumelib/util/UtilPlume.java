@@ -73,6 +73,8 @@ public final class UtilPlume {
     // TODO: Remove the unneeded.suppression key when the minimum EISOP Checker Framework
     // version always reports the return.
     "allcheckers:unneeded.suppression",
+    // The cast to a type variable cannot be checked.
+    "keyfor:cast.unsafe",
     "unchecked"
   })
   public static <T> @PolyNull @PolySigned T clone(@PolyNull @PolySigned T data) {
